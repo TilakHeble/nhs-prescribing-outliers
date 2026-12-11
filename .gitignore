@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+.DS_Store
+# monthly NHSBSA practice aggregates (~160 MB) and NHS England list-size files are re-fetched by the pipeline
+data/raw/
