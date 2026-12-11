@@ -1,0 +1,41 @@
+detector,name,anomaly,auc_vs_same_practice_clean,recall_at_1pct,false_alarm_clean
+max_z,Max robust z (single section),spike_3x,0.9919375,0.9275,0.01
+robust_z,Robust z-scores,spike_3x,0.94865625,0.265,0.0075
+pca_residual,PCA reconstruction error,spike_3x,0.96449375,0.8625,0.015
+iforest,Isolation forest,spike_3x,0.7857375,0.2025,0.01
+lof,Local outlier factor,spike_3x,0.8147562500000001,0.125,0.01
+knn,k-NN distance,spike_3x,0.784475,0.0525,0.0075
+autoencoder,Autoencoder,spike_3x,0.89093125,0.33,0.02
+change_ensemble,Change ensemble (max z + PCA residual),spike_3x,0.9850156249999998,0.925,0.015
+max_z,Max robust z (single section),spike_2x,0.96946875,0.6575,0.01
+robust_z,Robust z-scores,spike_2x,0.9034812499999998,0.09,0.0075
+pca_residual,PCA reconstruction error,spike_2x,0.9463062499999999,0.7875,0.015
+iforest,Isolation forest,spike_2x,0.70048125,0.0525,0.01
+lof,Local outlier factor,spike_2x,0.75495625,0.0575,0.01
+knn,k-NN distance,spike_2x,0.72098125,0.0175,0.0075
+autoencoder,Autoencoder,spike_2x,0.84851875,0.16,0.02
+change_ensemble,Change ensemble (max z + PCA residual),spike_2x,0.969859375,0.8225,0.015
+max_z,Max robust z (single section),new_area,0.97003125,0.7875,0.01
+robust_z,Robust z-scores,new_area,0.9197937500000001,0.27,0.0075
+pca_residual,PCA reconstruction error,new_area,0.8866687500000001,0.6175,0.015
+iforest,Isolation forest,new_area,0.7613875000000001,0.2425,0.01
+lof,Local outlier factor,new_area,0.8227375,0.18,0.01
+knn,k-NN distance,new_area,0.7992937500000001,0.1275,0.0075
+autoencoder,Autoencoder,new_area,0.8593500000000001,0.32,0.02
+change_ensemble,Change ensemble (max z + PCA residual),new_area,0.9442375000000001,0.74,0.015
+max_z,Max robust z (single section),substitution,0.966609375,0.6125,0.01
+robust_z,Robust z-scores,substitution,0.9339625,0.255,0.0075
+pca_residual,PCA reconstruction error,substitution,0.9787250000000001,0.8925,0.015
+iforest,Isolation forest,substitution,0.69505625,0.0125,0.01
+lof,Local outlier factor,substitution,0.81113125,0.0675,0.01
+knn,k-NN distance,substitution,0.7787000000000001,0.02,0.0075
+autoencoder,Autoencoder,substitution,0.917625,0.1675,0.02
+change_ensemble,Change ensemble (max z + PCA residual),substitution,0.982225,0.8625,0.015
+max_z,Max robust z (single section),diffuse_1.5x,0.9815375,0.625,0.01
+robust_z,Robust z-scores,diffuse_1.5x,0.98521875,0.7775,0.0075
+pca_residual,PCA reconstruction error,diffuse_1.5x,0.99915625,0.9875,0.015
+iforest,Isolation forest,diffuse_1.5x,0.9634,0.4775,0.01
+lof,Local outlier factor,diffuse_1.5x,0.91990625,0.3375,0.01
+knn,k-NN distance,diffuse_1.5x,0.89704375,0.2225,0.0075
+autoencoder,Autoencoder,diffuse_1.5x,0.9917812500000001,0.9025,0.02
+change_ensemble,Change ensemble (max z + PCA residual),diffuse_1.5x,0.9957874999999999,0.9275,0.015

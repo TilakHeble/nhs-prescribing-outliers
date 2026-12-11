@@ -1,0 +1,33 @@
+{
+  "practices_Y1": 6081,
+  "practices_Y2": 6080,
+  "alert_rate": 0.01,
+  "measures_used": [
+    "broad_spectrum_abx",
+    "trimethoprim_vs_nitro",
+    "minocycline_cost",
+    "nsaids_non_preferred",
+    "strong_opioids",
+    "gabapentinoids",
+    "hypnotics_anxiolytics",
+    "oxycodone_naloxone_cost",
+    "lidocaine_plaster_cost",
+    "dosulepin_cost",
+    "amiodarone_dronedarone_cost",
+    "saba_vs_ics",
+    "liothyronine_cost",
+    "omega3_cost",
+    "gluten_free_cost",
+    "rubefacients_cost",
+    "silk_garments_cost",
+    "doxazosin_mr_cost"
+  ],
+  "practices_with_3plus_flags": 550,
+  "anomaly_types_k": 3,
+  "pca_components_80pct": 42,
+  "spearman_adjusted_vs_composition": 0.9344573557784864,
+  "change_auc_vs_2plus_big_measure_moves": 0.49143954761384334,
+  "change_practices": 6080,
+  "change_restructured_share_all": 0.005592105263157895,
+  "change_restructured_share_flagged": 0.09836065573770492
+}

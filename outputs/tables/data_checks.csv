@@ -1,0 +1,12 @@
+check,ours,reference,pass,note
+EPD 202409: total items,100439162.0,100439162.0,True,national SUM in NHSBSA's API vs sum of practice rows
+EPD 202409: total actual cost (GBP),836301328.14236,836301328.1423638,True,
+EPD 202409: items in profile sections <= total,1.0,1.0,True,
+EPD 202503: total items,102889799.0,102889799.0,True,national SUM in NHSBSA's API vs sum of practice rows
+EPD 202503: total actual cost (GBP),836409047.37209,836409047.3720896,True,
+EPD 202503: items in profile sections <= total,1.0,1.0,True,
+EPD 202608: total items,102050994.0,102050994.0,True,national SUM in NHSBSA's API vs sum of practice rows
+EPD 202608: total actual cost (GBP),904525399.92187,904525399.9218651,True,
+EPD 202608: items in profile sections <= total,1.0,1.0,True,
+"Registered patients, 1 Nov 2026",62878777.0,62878777.0,True,"NHS England headline figure, Patients Registered at a GP Practice, November 2026"
+Share of 2025-26 items in kept GP practices (>= 97%),1.0,1.0,True,98.3%

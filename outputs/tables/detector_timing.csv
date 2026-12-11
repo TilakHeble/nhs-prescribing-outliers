@@ -1,0 +1,11 @@
+detector,name,fit_seconds
+robust_z,Robust z-scores,5.9604644775390625e-06
+max_z,Max robust z (single section),3.814697265625e-06
+pca_residual,PCA reconstruction error,0.04872298240661621
+mcd,Robust Mahalanobis (MCD),1.6467628479003906
+iforest,Isolation forest,0.6428871154785156
+lof,Local outlier factor,0.1463618278503418
+knn,k-NN distance,0.009588956832885742
+ocsvm,One-class SVM,0.08778738975524902
+autoencoder,Autoencoder,9.951136827468872
+ensemble,Ensemble (mean rank),2.315302610397339

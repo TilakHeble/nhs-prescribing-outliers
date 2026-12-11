@@ -1,0 +1,19 @@
+measure,description,worst5pct_rate_flagged,worst5pct_rate_others,lift
+nsaids_non_preferred,"NSAIDs other than ibuprofen and naproxen, share of NSAIDs",0.21052631578947367,0.04851304203356039,4.339581831290555
+gabapentinoids,Pregabalin and gabapentin items,0.16393442622950818,0.0488453231433793,3.35619493699119
+hypnotics_anxiolytics,Hypnotic and anxiolytic items,0.16393442622950818,0.0488453231433793,3.35619493699119
+saba_vs_ics,Short-acting beta-agonist inhalers as a share of SABA + inhaled steroids,0.13114754098360656,0.049177604253198205,2.666814355338946
+gluten_free_cost,Gluten-free food spend,0.11475409836065574,0.04934374480810766,2.3256057846221783
+rubefacients_cost,Rubefacients and topical NSAIDs spend (low priority),0.09836065573770492,0.04950988536301711,1.9866872043129056
+strong_opioids,Strong opioid items,0.09836065573770492,0.04950988536301711,1.9866872043129056
+broad_spectrum_abx,"Co-amoxiclav, cephalosporins and quinolones as a share of antibacterials",0.06557377049180328,0.04984216647283602,1.3156284153005464
+trimethoprim_vs_nitro,Trimethoprim as a share of trimethoprim + nitrofurantoin,0.05660377358490566,0.05003324468085106,1.131323262082367
+dosulepin_cost,"Dosulepin spend (low priority, safety)",0.04918032786885246,0.050008307027745474,0.983443167583465
+lidocaine_plaster_cost,Lidocaine plaster spend (low priority),0.04918032786885246,0.050008307027745474,0.983443167583465
+omega3_cost,Omega-3 spend (low priority),0.04918032786885246,0.050008307027745474,0.983443167583465
+silk_garments_cost,Silk garment spend (low priority),0.03278688524590164,0.05017444758265493,0.6534578221691456
+amiodarone_dronedarone_cost,Amiodarone + dronedarone spend (low priority),0.03278688524590164,0.05017444758265493,0.6534578221691456
+doxazosin_mr_cost,Doxazosin modified-release spend (low priority),0.03278688524590164,0.05017444758265493,0.6534578221691456
+oxycodone_naloxone_cost,Oxycodone + naloxone spend (low priority),0.01639344262295082,0.05034058813756438,0.3256505978466699
+minocycline_cost,Minocycline spend (low priority),0.0,0.050506728692473836,0.0
+liothyronine_cost,Liothyronine spend (low priority),0.0,0.050506728692473836,0.0

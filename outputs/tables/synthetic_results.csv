@@ -1,0 +1,51 @@
+detector,name,anomaly,auc_vs_same_practice_clean,recall_at_1pct,false_alarm_clean,median_rank_change
+robust_z,Robust z-scores,spike_3x,0.6812125,0.0225,0.015,0.1324823943661972
+max_z,Max robust z (single section),spike_3x,0.81240625,0.03,0.02,0.2380281690140845
+pca_residual,PCA reconstruction error,spike_3x,0.8305125,0.155,0.0125,0.2688380281690141
+mcd,Robust Mahalanobis (MCD),spike_3x,0.6166125,0.0275,0.025,0.0641725352112676
+iforest,Isolation forest,spike_3x,0.5895374999999999,0.0175,0.0125,0.07112676056338028
+lof,Local outlier factor,spike_3x,0.6519374999999998,0.02,0.0175,0.08917253521126761
+knn,k-NN distance,spike_3x,0.6337437499999999,0.02,0.0125,0.08116197183098592
+ocsvm,One-class SVM,spike_3x,0.61195,0.095,0.0475,0.07077464788732395
+autoencoder,Autoencoder,spike_3x,0.784225,0.045,0.015,0.23838028169014083
+ensemble,Ensemble (mean rank),spike_3x,0.6945125,0.025,0.02,0.15308098591549296
+robust_z,Robust z-scores,spike_2x,0.5781125,0.015,0.015,0.04894366197183098
+max_z,Max robust z (single section),spike_2x,0.6579499999999999,0.02,0.02,0.013820422535211268
+pca_residual,PCA reconstruction error,spike_2x,0.6909625,0.025,0.0125,0.13160211267605634
+mcd,Robust Mahalanobis (MCD),spike_2x,0.5486375,0.025,0.025,0.027376760563380283
+iforest,Isolation forest,spike_2x,0.55740625,0.015,0.0125,0.04471830985915493
+lof,Local outlier factor,spike_2x,0.5623625,0.0175,0.0175,0.03917253521126761
+knn,k-NN distance,spike_2x,0.5574749999999999,0.015,0.0125,0.03397887323943662
+ocsvm,One-class SVM,spike_2x,0.54988125,0.065,0.0475,0.029665492957746478
+autoencoder,Autoencoder,spike_2x,0.655725,0.025,0.015,0.10880281690140844
+ensemble,Ensemble (mean rank),spike_2x,0.5989906250000001,0.025,0.02,0.07720070422535211
+robust_z,Robust z-scores,new_area,0.6755499999999999,0.015,0.015,0.10897887323943661
+max_z,Max robust z (single section),new_area,0.7872187500000001,0.035,0.02,0.20660211267605633
+pca_residual,PCA reconstruction error,new_area,0.8102374999999999,0.21,0.0125,0.2363556338028169
+mcd,Robust Mahalanobis (MCD),new_area,0.602875,0.0175,0.025,0.044982394366197186
+iforest,Isolation forest,new_area,0.58853125,0.015,0.0125,0.06073943661971831
+lof,Local outlier factor,new_area,0.64929375,0.025,0.0175,0.08433098591549296
+knn,k-NN distance,new_area,0.638575,0.015,0.0125,0.08283450704225352
+ocsvm,One-class SVM,new_area,0.6224375,0.08,0.0475,0.07878521126760564
+autoencoder,Autoencoder,new_area,0.7809375000000001,0.0775,0.015,0.22852112676056338
+ensemble,Ensemble (mean rank),new_area,0.682825,0.0275,0.02,0.1381161971830986
+robust_z,Robust z-scores,substitution,0.652825,0.0225,0.015,0.12623239436619718
+max_z,Max robust z (single section),substitution,0.7507531249999999,0.02,0.02,0.16329225352112675
+pca_residual,PCA reconstruction error,substitution,0.8121937499999999,0.1,0.0125,0.24163732394366197
+mcd,Robust Mahalanobis (MCD),substitution,0.58295,0.0275,0.025,0.04357394366197183
+iforest,Isolation forest,substitution,0.60345,0.0175,0.0125,0.09894366197183098
+lof,Local outlier factor,substitution,0.6249312499999999,0.02,0.0175,0.07139084507042254
+knn,k-NN distance,substitution,0.6061500000000001,0.015,0.0125,0.06188380281690141
+ocsvm,One-class SVM,substitution,0.620825,0.0875,0.0475,0.07077464788732395
+autoencoder,Autoencoder,substitution,0.76803125,0.05,0.015,0.2193661971830986
+ensemble,Ensemble (mean rank),substitution,0.6736499999999999,0.0275,0.02,0.1506161971830986
+robust_z,Robust z-scores,diffuse_1.5x,0.641875,0.025,0.015,0.14040492957746478
+max_z,Max robust z (single section),diffuse_1.5x,0.6307875000000001,0.02,0.02,0.053433098591549294
+pca_residual,PCA reconstruction error,diffuse_1.5x,0.8078875000000001,0.04,0.0125,0.26566901408450705
+mcd,Robust Mahalanobis (MCD),diffuse_1.5x,0.5798937500000001,0.025,0.025,0.05959507042253521
+iforest,Isolation forest,diffuse_1.5x,0.6576687499999998,0.0175,0.0125,0.15149647887323944
+lof,Local outlier factor,diffuse_1.5x,0.61405625,0.02,0.0175,0.08767605633802816
+knn,k-NN distance,diffuse_1.5x,0.6072624999999999,0.015,0.0125,0.08459507042253521
+ocsvm,One-class SVM,diffuse_1.5x,0.578425,0.08,0.0475,0.06126760563380282
+autoencoder,Autoencoder,diffuse_1.5x,0.7617062499999999,0.0375,0.015,0.2420774647887324
+ensemble,Ensemble (mean rank),diffuse_1.5x,0.681053125,0.03,0.02,0.18036971830985915
