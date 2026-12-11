@@ -1,0 +1,94 @@
+code,name
+0101,Dyspepsia and gastro-oesophageal reflux
+0102,Antispasmodics and gut motility
+0103,Antisecretory drugs and ulcer healing (PPIs)
+0104,Acute diarrhoea
+0105,Chronic bowel disorders
+0106,Laxatives
+0107,Local preparations for anal and rectal disorders
+0109,Drugs affecting intestinal secretions
+0201,Positive inotropic drugs
+0202,Diuretics
+0203,Anti-arrhythmic drugs
+0204,Beta-blockers
+0205,Hypertension and heart failure
+0206,Nitrates and calcium-channel blockers
+0207,Sympathomimetics
+0208,Anticoagulants
+0209,Antiplatelet drugs
+0211,Antifibrinolytics and haemostatics
+0212,Lipid-regulating drugs
+0301,Bronchodilators
+0302,Inhaled corticosteroids
+0303,Cromoglicate and leukotriene antagonists
+0304,Antihistamines and allergic emergencies
+0307,Mucolytics
+0309,Antitussives
+0401,Hypnotics and anxiolytics
+0402,Antipsychotics and drugs for mania
+0403,Antidepressants
+0404,CNS stimulants and ADHD drugs
+0405,Obesity drugs
+0406,Nausea and vertigo
+0407,Analgesics
+0408,Antiepileptics
+0409,Parkinsonism drugs
+0410,Substance dependence
+0411,Dementia drugs
+0501,Antibacterials
+0502,Antifungals
+0503,Antivirals
+0504,Antiprotozoals
+0505,Anthelmintics
+0601,Diabetes drugs and devices
+0602,Thyroid and antithyroid drugs
+0603,Corticosteroids
+0604,Sex hormones
+0605,Hypothalamic and pituitary hormones
+0606,Bone metabolism drugs
+0607,Other endocrine drugs
+0702,Obstetric and gynaecological drugs
+0703,Contraceptives
+0704,Urinary-tract disorders
+0801,Cytotoxic drugs
+0802,Immunosuppressants
+0803,Hormone antagonists for cancer
+0901,Anaemias and blood disorders
+0902,Fluids and electrolytes
+0905,Minerals
+0906,Vitamins
+0910,Compound vitamin and mineral preparations
+0913,Foods and nutrition products
+0914,Specialised foods (metabolic)
+1001,Arthritis drugs (NSAIDs and DMARDs)
+1002,Neuromuscular disorders
+1003,Soft-tissue and local pain relief
+1103,Eye anti-infectives
+1104,Eye corticosteroids and anti-inflammatories
+1105,Mydriatics and cycloplegics
+1106,Glaucoma drugs
+1108,Tear deficiency and other eye preparations
+1201,Ear preparations
+1202,Nasal preparations
+1203,Oropharynx preparations
+1302,Emollients and barrier preparations
+1303,Topical antipruritics
+1304,Topical corticosteroids
+1305,Psoriasis and eczema drugs
+1306,Acne and rosacea
+1307,Warts and calluses
+1308,Sunscreens and camouflagers
+1309,Scalp and hair preparations
+1310,Skin anti-infectives
+1311,Skin cleansers and antiseptics
+1312,Antiperspirants
+1314,Topical circulatory preparations
+1404,Vaccines and antisera
+1501,General anaesthesia
+1502,Local anaesthesia
+ch19,Other drugs and preparations (ch. 19)
+ch20,Dressings (ch. 20)
+ch21,Appliances (ch. 21)
+ch22,Incontinence appliances (ch. 22)
+ch23,Stoma appliances (ch. 23)
+other,Other drug sections
